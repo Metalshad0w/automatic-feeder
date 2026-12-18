@@ -39,7 +39,7 @@ bool bufferOverflow = false;
 
 // --- Configuração (persistida na EEPROM) ---
 int feedInterval = 4;
-int feedQuantityTime = 500;
+int feedQuantityTime = 1000;
 int startHour = DEFAULT_START_HOUR;  // horário de funcionamento: [startHour, endHour)
 int endHour = DEFAULT_END_HOUR;      // endHour = 24 vale até 23:59
 unsigned long lastFeedEpoch = 0;     // epoch local da última alimentação (0 = desconhecida)
